@@ -11,7 +11,7 @@
 
 [SCAYLE](https://scayle.com) is a full-featured e-commerce software solution that comes with flexible APIs. Within SCAYLE, you can manage all aspects of your shop, such as products, stocks, customers, and transactions.
 
-Learn more about [Scayles’s architecture](https://scayle.dev/en/dev/getting-started/introduction) and [commerce modules](https://scayle.dev/en/dev/getting-started/introduction) in the Docs.
+Learn more about [Scayles’s architecture](https://scayle.dev/documentation) and [commerce modules](https://scayle.dev/documentation) in the Docs.
 
 ## Other channels
 
